@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,7 +9,7 @@
 </head>
 <body>
     <x-navbar />
-    
+
     <main>
         <section class="relative bg-cover bg-center h-[80vh]" style="background-image: url('/images/hero-dog-1.jpg');">
             <div class="absolute inset-0 bg-black/40"></div>

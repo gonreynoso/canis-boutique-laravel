@@ -1,14 +1,3 @@
-{{--<nav class="bg-white shadow fixed w-full top-0 z-50">--}}
-{{--    <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-16">--}}
-{{--        <a href="/" class="text-xl font-bold text-pink-600">Canis Boutique</a>--}}
-{{--        <ul class="flex gap-6 text-gray-700">--}}
-{{--            <li><a href="#servicios" class="hover:text-pink-600">Servicios</a></li>--}}
-{{--            <li><a href="#productos" class="hover:text-pink-600">Productos</a></li>--}}
-{{--            <li><a href="#contacto" class="hover:text-pink-600">Contacto</a></li>--}}
-{{--        </ul>--}}
-{{--        <a href="#reserva" class="bg-pink-600 text-white px-4 py-2 rounded-lg hover:bg-pink-700">Reservar Cita</a>--}}
-{{--    </div>--}}
-{{--</nav>--}}
 <header class="bg-white shadow">
     <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-16">
         <!-- Logo -->
