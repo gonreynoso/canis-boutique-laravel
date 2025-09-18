@@ -1,0 +1,23 @@
+services:
+  app:
+    image: php:8.3-apache
+    container_name: laravel_app
+    ports:
+      - "8080:80"
+    volumes:
+      - ./src:/var/www/html
+    working_dir: /var/www/html
+    depends_on:
+      - composer
+    build:
+      context: .
+      dockerfile: Dockerfile
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+
+  composer:
+    image: composer:2
+    container_name: laravel_composer
+    volumes:
+      - ./src:/app
